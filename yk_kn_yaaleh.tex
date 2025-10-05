@@ -1,0 +1,99 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{cjhebrew}
+\usepackage{csquotes}
+\usepackage{sectsty}
+\usepackage{setspace}
+\usepackage{tabularx, longtable}
+\allsectionsfont{\centering}
+\usepackage{geometry}
+\geometry{
+    letterpaper,
+    top=0.75in,
+    left=0.75in,
+    right=0.75in,
+    bottom=0.75in
+}
+
+\onehalfspacing
+
+\makeatletter
+\newenvironment{singlequote}
+  {\quote\setstretch{\setspace@singlespace}}
+  {\endquote}
+\makeatother
+
+\SetBlockEnvironment{singlequote}
+
+\renewcommand{\arraystretch	}{1.33}
+
+\newcommand{\comment}[1]{}
+
+\newcommand{\tabText}[2]{
+    \noindent \large #1 & \LARGE #2 \tabularnewline}
+
+\newcommand{\stanza}[6]{
+    \tabText{At \textit{Kol Nidrei} #1} {\<ya`a:lEh #2 me`ErEb>}
+    \tabText{\hspace{1.25em}By \textit{Shacharit}, #3,}{\<\hspace{1.25em}w:yAbo' #4 mib*oqEr>}
+    \tabText{\hspace{2.5em}Come \textit{Ne'ilah} #5.}{\<\hspace{2.5em}w:yerA'Eh #6 `ad `AreEb>}
+}
+    
+
+\begin{document}
+    \section*{{\LARGE Ya'aleh} \quad {\Huge\<ya`a:lEh>}}
+    \subsection*{Translator's Note}
+    The text of this reverse-acrostic piyyut uses a very regularized meter of \\
+     \begin{longtable}{m{0.5\textwidth}>
+            {\raggedleft}m{0.5\textwidth}}
+        \tabText{\hspace{3em}[it] arises \ldots\ at evening,} 
+            {\hspace{3em}\<ya`a:lEh ;;; me`ErEb>}
+        \tabText{\hspace{3em}[it] arrives \ldots\ by morning,}
+            {\<w:yAbo' ;;; mib*oqEr>}
+        \tabText{\hspace{3em}[it] appears \ldots\ come evening.}
+            {\<w:yerA'Eh ;;; `ad `AreEb>}
+    \end{longtable}
+
+    I initially thought to simply invert the time and verb positions in English:
+    \begin{displayquote}
+    {\large\textit{At evening \ldots\ arises\\
+        By morning \ldots\ arrives\\
+        Come evening \ldots\ appears}}\\
+    \end{displayquote}
+
+    But have ultimately decided that since the piyyut is describing the arc of Yom Kippur, instead of the poet's literal `evening' \ldots `morning' \ldots `evening' to choose words that emphasize the connection to the day's services.
+
+    \noindent\hfil\rule{0.33\textwidth}{.4pt}\hfil
+    \subsection*{} %piyyut body
+    
+    \begin{longtable}{m{0.5\textwidth}>
+            {\raggedleft}m{0.5\textwidth}}
+        \stanza{our supplications arise}{{\huge t*a}.ha:nUnenU}
+            {our pleas for help arrive}{{\huge +sa}w:`AtenU}
+            {our song\footnote{lit: our singing} appears}{{\huge ri}n*UnenU}
+        \stanza{our voices arise}{{\huge q}OlenU}
+            {our righteousness\footnote{in Mishnaic/Talmudic Hebrew, {\normalsize/\<.sdq>/} can also contextually mean legal vindication.} arrives}
+                {{\huge .si}d:qAtenU}
+            {our ransom\footnote{the term does mean "redemption" in casual usage} appears}{{\huge p*i}d:yOnenU}
+        \stanza{our suffering arises}{{\huge `i}nUyeynU}
+            {our forgiveness arrives}{{\huge s:}liy.hAatenU}
+            {our groaning\footnote{this phrase reads problematically.  {\normalsize \<n'qh>} does mean groaning in both modern and ancient Hebrew lexica, but I feel the poet is more likely working from the root {\normalsize /\<nqy>/}, meaning clean or innocent, rendering the phrase ``our innocence'' instead} appears}{{\huge na}'a:qAtenU}
+        \stanza{our tests arise}{{\huge m:}nUsenU}
+            {[they] address Him}{{\huge l:}ma`a:nO}
+            {our atonement appears}{{\huge k*i}p*UrenU}
+        \newpage
+        \stanza{our salvation arises}{{\huge yi}+s:`enU}
+            {our purity arrives}{{\huge .tA}hA:renU}
+            {our grace\footnote{this line really has the implication of ``the grace we have received''} appears}
+                {{\huge .hi}nUnenU}
+        \stanza{our remembrance[s] arise}{{\huge zi}c:rOnenU}
+            {our confessions arrive}{{\huge wi}`UdenU}
+            {our splendor/dignity appears}{{\huge ha}d:rAtenU}
+        \stanza{our strikes\footnote{this is referring to the custom of striking the chest during the confessions} arise}
+                {{\huge d*A}p:qenU}
+            {our joy arrives}{{\huge g*i}lenU}
+            {our requests\footnote{in a more literal reading, ``those which we have requested''} appear}{{\huge b*a}q*A+sAtenU}
+        \stanza{our groaning arises}{{\huge 'E}n:qAtenU}
+            {it comes to You}{{\huge 'e}lEyKA}
+            {our God appears}{{\huge 'e}leynU}
+     \end{longtable}
+\end{document}
